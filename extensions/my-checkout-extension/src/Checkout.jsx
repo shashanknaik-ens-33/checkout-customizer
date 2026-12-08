@@ -1,58 +1,24 @@
-import '@shopify/ui-extensions/preact';
-import {render} from "preact";
+import "@shopify/ui-extensions/preact";
+import { render } from "preact";
 
-// 1. Export the extension
-export default async () => {
-  render(<Extension />, document.body)
-};
+export default function checkoutExtension() {
+  render(<CheckoutReassurance />, document.body);
+}
 
-function Extension() {
-  // 2. Check instructions for feature availability
-  if (!shopify.instructions.value.metafields.canSetCartMetafields) {
-    return (
-      <s-banner heading="my-checkout-extension" tone="warning">
-        {shopify.i18n.translate("metafieldChangesAreNotSupported")}
-      </s-banner>
-    );
-  }
-
-  const freeGiftRequested = shopify.appMetafields.value.find(
-    (appMetafield) =>
-      appMetafield.target.type === "cart" &&
-      appMetafield.metafield.namespace === "$app" &&
-      appMetafield.metafield.key === "requestedFreeGift",
-  );
-
-  // 3. Render a UI
+function CheckoutReassurance() {
   return (
-    <s-banner heading="my-checkout-extension">
+    <s-banner heading="A smooth checkout, every step of the way" tone="info">
       <s-stack gap="base">
         <s-text>
-          {shopify.i18n.translate("welcome", {
-            target: <s-text type="emphasis">{shopify.extension.target}</s-text>,
-          })}
+          Your order is being placed securely. Review your details above and
+          choose the delivery option that works best for you.
         </s-text>
-        <s-checkbox
-          checked={freeGiftRequested?.metafield?.value === "true"}
-          onChange={onCheckboxChange}
-          label={shopify.i18n.translate("iWouldLikeAFreeGiftWithMyOrder")}
-        />
+        <s-divider />
+        <s-text>
+          Need help with your order? Contact our team and we’ll be happy to
+          help.
+        </s-text>
       </s-stack>
     </s-banner>
   );
-
-  async function onCheckboxChange(event) {
-    const isChecked = event.target.checked;
-    // 4. Call the API to modify checkout
-    const result = await shopify.applyMetafieldChange({
-      type: "updateCartMetafield",
-      metafield: {
-        namespace: "$app",
-        key: "requestedFreeGift",
-        value: isChecked ? "true" : "false",
-        type: "boolean",
-      },
-    });
-    console.log("applyMetafieldChange result", result);
-  }
 }
