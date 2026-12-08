@@ -24,6 +24,19 @@ target = "purchase.checkout.block.render"
 # https://shopify.dev/docs/apps/build/checkout/capabilities#storefront-api-access
 api_access = true
 
+[extensions.settings]
+[[extensions.settings.fields]]
+key = "offer_one"
+type = "variant_reference"
+name = "Cross-sell product 1"
+description = "Choose a lipstick or lip gloss to offer in checkout."
+
+[[extensions.settings.fields]]
+key = "offer_two"
+type = "variant_reference"
+name = "Cross-sell product 2"
+description = "Choose a second lipstick or lip gloss to offer in checkout."
+
 # Gives your extension access to make external network calls, using the
 # JavaScript `fetch()` API. Learn more:
 # https://shopify.dev/docs/apps/build/checkout/capabilities#network-access
