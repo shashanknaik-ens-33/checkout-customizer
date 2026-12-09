@@ -20,6 +20,7 @@ const OFFER_QUERY = `#graphql
         product {
           id
           title
+          vendor
         }
       }
     }
@@ -106,8 +107,10 @@ function ProductCrossSell() {
   if (offers.length === 0 && !error && !message) return null;
 
   return (
-    <s-section heading="Complete your lip look">
+    <s-section>
       <s-stack gap="base">
+        <s-heading>FINISH STRONG.</s-heading>
+        <s-text>Add a little something extra. Your look will thank you.</s-text>
         {offers.map((variant) => {
           const price = new Intl.NumberFormat(undefined, {
             style: "currency",
@@ -119,28 +122,23 @@ function ProductCrossSell() {
               : "";
 
           return (
-            <s-stack
-              key={variant.id}
-              direction="inline"
-              gap="base"
-              alignItems="center"
-            >
-              {variant.image?.url ? (
-                <s-image
-                  src={variant.image.url}
-                  alt={variant.image.altText || variant.product.title}
-                  aspectRatio="1"
-                  inlineSize="60px"
-                />
-              ) : null}
+            <s-stack key={variant.id} direction="inline" gap="base" alignItems="center">
+              <s-product-thumbnail
+                src={variant.image?.url}
+                alt={variant.image?.altText || variant.product.title}
+                size="small"
+              />
               <s-stack gap="small" inlineSize="fill">
                 <s-text type="strong">
                   {variant.product.title}{variantName}
                 </s-text>
+                {variant.product.vendor ? (
+                  <s-text tone="subdued">{variant.product.vendor}</s-text>
+                ) : null}
                 <s-text>{price}</s-text>
               </s-stack>
               <s-button
-                variant="secondary"
+                variant="primary"
                 disabled={
                   addingId === variant.id ||
                   !shopify.instructions.value.lines.canAddCartLine
