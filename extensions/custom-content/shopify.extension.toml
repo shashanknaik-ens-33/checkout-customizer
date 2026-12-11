@@ -3,6 +3,7 @@ api_version = "2026-10"
 [[extensions]]
 name = "Custom content"
 handle = "custom-content"
+uid = "e3dda4cb-2bc2-f5f3-0744-a6324673a6922da092b9"
 type = "ui_extension"
 
 [[extensions.targeting]]

@@ -3,6 +3,7 @@ api_version = "2026-10"
 [[extensions]]
 name = "Static content"
 handle = "static-content"
+uid = "b41bb91e-a826-ebc6-0860-44ed1df5525dbc9eaf65"
 type = "ui_extension"
 
 [[extensions.targeting]]

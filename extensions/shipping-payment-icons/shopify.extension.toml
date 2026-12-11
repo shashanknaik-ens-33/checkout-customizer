@@ -3,6 +3,7 @@ api_version = "2026-10"
 [[extensions]]
 name = "Shipping & Payment icons"
 handle = "shipping-payment-icons"
+uid = "29f6b25d-0feb-8760-5856-effe2013c71680294ca6"
 type = "ui_extension"
 
 [[extensions.targeting]]

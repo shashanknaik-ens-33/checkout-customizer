@@ -3,6 +3,7 @@ api_version = "2026-10"
 [[extensions]]
 name = "Upsell Block"
 handle = "upsell-block"
+uid = "20a2699e-f889-9be6-0791-978c4de457f2fb6aef70"
 type = "ui_extension"
 
 [[extensions.targeting]]

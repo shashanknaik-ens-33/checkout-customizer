@@ -3,6 +3,7 @@ api_version = "2026-10"
 [[extensions]]
 name = "Custom field"
 handle = "custom-field"
+uid = "54c6a97b-b99d-73f5-ed5f-cd50499c45c69ddfce6c"
 type = "ui_extension"
 
 [[extensions.targeting]]

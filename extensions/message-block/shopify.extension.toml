@@ -3,6 +3,7 @@ api_version = "2026-10"
 [[extensions]]
 name = "Message Block"
 handle = "message-block"
+uid = "2ad5e7a8-cf0f-0340-fcf4-cdf80c2a7bf1cd609048"
 type = "ui_extension"
 
 [[extensions.targeting]]

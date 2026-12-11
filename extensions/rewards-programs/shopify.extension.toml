@@ -3,6 +3,7 @@ api_version = "2026-10"
 [[extensions]]
 name = "Rewards Programs (Recommendation)"
 handle = "rewards-programs"
+uid = "0e2ae612-37ee-055d-0293-3e1f038ec728e62ee2c0"
 type = "ui_extension"
 
 [[extensions.targeting]]

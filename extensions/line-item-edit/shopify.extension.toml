@@ -3,6 +3,7 @@ api_version = "2026-10"
 [[extensions]]
 name = "Line item edit"
 handle = "line-item-edit"
+uid = "bcfc64ae-bafb-2162-380b-62d78d64ad5aa5723644"
 type = "ui_extension"
 
 [[extensions.targeting]]

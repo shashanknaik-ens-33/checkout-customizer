@@ -3,6 +3,7 @@ api_version = "2026-10"
 [[extensions]]
 name = "Free Shipping Bar (Basic)"
 handle = "free-shipping-bar"
+uid = "5af6b22f-55d7-98b1-7ac3-639c56be3a05c2200a6a"
 type = "ui_extension"
 
 [[extensions.targeting]]

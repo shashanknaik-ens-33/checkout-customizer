@@ -3,6 +3,7 @@ api_version = "2026-10"
 [[extensions]]
 name = "Line Item Offers & Actions"
 handle = "line-item-offers"
+uid = "6a206c94-8b21-a626-6a6b-b65218c55395cd584915"
 type = "ui_extension"
 
 [[extensions.targeting]]

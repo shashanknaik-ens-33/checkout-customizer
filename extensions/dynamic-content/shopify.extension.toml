@@ -3,6 +3,7 @@ api_version = "2026-10"
 [[extensions]]
 name = "Dynamic content"
 handle = "dynamic-content"
+uid = "a78033d9-a446-046c-17be-b5c8d088594199acf692"
 type = "ui_extension"
 
 [[extensions.targeting]]
