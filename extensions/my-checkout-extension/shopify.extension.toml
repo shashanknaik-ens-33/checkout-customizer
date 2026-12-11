@@ -6,7 +6,7 @@
 api_version = "2026-10"
 
 [[extensions]]
-name = "my-checkout-extension"
+name = "Checkout Upsell"
 handle = "my-checkout-extension"
 type = "ui_extension"
 uid = "0db3d2ca-7bcf-982e-f808-e97d93287bf801da5ed5"
@@ -25,17 +25,10 @@ target = "purchase.checkout.block.render"
 api_access = true
 
 [extensions.settings]
-[[extensions.settings.fields]]
-key = "offer_one"
-type = "variant_reference"
-name = "Cross-sell product 1"
-description = "Choose a lipstick or lip gloss to offer in checkout."
-
-[[extensions.settings.fields]]
-key = "offer_two"
-type = "variant_reference"
-name = "Cross-sell product 2"
-description = "Choose a second lipstick or lip gloss to offer in checkout."
+[[extensions.metafields]]
+namespace = "$app"
+key = "checkout_config"
+owner_type = "SHOP"
 
 # Gives your extension access to make external network calls, using the
 # JavaScript `fetch()` API. Learn more:

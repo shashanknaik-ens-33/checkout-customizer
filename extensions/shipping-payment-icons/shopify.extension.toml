@@ -1,0 +1,19 @@
+api_version = "2026-10"
+
+[[extensions]]
+name = "Shipping & Payment icons"
+handle = "shipping-payment-icons"
+type = "ui_extension"
+
+[[extensions.targeting]]
+module = "./src/Shipping.jsx"
+target = "purchase.checkout.shipping-option-list.render-before"
+
+[[extensions.targeting]]
+module = "./src/Payment.jsx"
+target = "purchase.checkout.payment-method-list.render-before"
+
+[[extensions.metafields]]
+namespace = "$app"
+key = "checkout_config"
+owner_type = "SHOP"

@@ -1,0 +1,20 @@
+api_version = "2026-10"
+
+[[extensions]]
+name = "Line Item Offers & Actions"
+handle = "line-item-offers"
+type = "ui_extension"
+
+[[extensions.targeting]]
+module = "./src/Block.jsx"
+target = "purchase.checkout.block.render"
+
+[[extensions.metafields]]
+namespace = "$app"
+key = "checkout_config"
+owner_type = "SHOP"
+
+[extensions.capabilities]
+api_access = true
+
+[extensions.settings]
