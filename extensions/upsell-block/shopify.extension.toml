@@ -17,5 +17,3 @@ owner_type = "SHOP"
 
 [extensions.capabilities]
 api_access = true
-
-[extensions.settings]

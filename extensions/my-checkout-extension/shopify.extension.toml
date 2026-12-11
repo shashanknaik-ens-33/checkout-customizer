@@ -24,7 +24,6 @@ target = "purchase.checkout.block.render"
 # https://shopify.dev/docs/apps/build/checkout/capabilities#storefront-api-access
 api_access = true
 
-[extensions.settings]
 [[extensions.metafields]]
 namespace = "$app"
 key = "checkout_config"
